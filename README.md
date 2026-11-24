@@ -1,5 +1,7 @@
 # clicker.py
 
+[![License](https://img.shields.io/badge/license-MIT-lightgray.svg)](https://github.com/andrewmacheret/clicker/blob/master/LICENSE.md)
+
 An auto-clicker script that runs in python on macOS and listens to the capslock key state.
 
 # usage
